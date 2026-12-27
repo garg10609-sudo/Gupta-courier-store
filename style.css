@@ -1,0 +1,613 @@
+/* =================================
+   GUPTA COURIER STORE
+   CLEAN PROFESSIONAL STYLESHEET
+================================= */
+
+/* 1. BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #252b28;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* 2. NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #16834a;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #333333;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #16834a;
+}
+
+.nav-btn,
+.primary-btn {
+    background-color: #16834a;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 520px;
+    background-color: #edf7f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+    flex: 1;
+}
+
+.tagline {
+    color: #16834a;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #16834a;
+}
+
+.hero-description {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    border: 2px solid #16834a;
+    color: #16834a;
+    padding: 11px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.delivery-card {
+    width: 100%;
+    max-width: 380px;
+    min-height: 320px;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.delivery-icon {
+    font-size: 90px;
+    margin-bottom: 25px;
+}
+
+.delivery-card h2 {
+    color: #16834a;
+    margin-bottom: 12px;
+}
+
+.delivery-card p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+.delivery-status {
+    margin-top: 25px;
+    color: #16834a;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+/* 4. COMMON SECTIONS */
+
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: #16834a;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-top: 12px;
+}
+
+
+/* 5. ABOUT SECTION */
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    background-color: #f5f8f6;
+    border-radius: 15px;
+    border-left: 5px solid #16834a;
+    font-size: 16px;
+    line-height: 2;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    text-align: center;
+    color: #555555;
+}
+
+.about-content h3 {
+    color: #16834a;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.about-content p {
+    line-height: 1.8;
+    color: #555555;
+}
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.highlight-card {
+    background: white;
+    padding: 22px 12px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e4eee7;
+    transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.highlight-card span {
+    font-size: 35px;
+}
+
+.highlight-card h3 {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+.highlight-card p {
+    font-size: 13px;
+}
+
+
+/* 6. SERVICES SECTION */
+
+.services {
+    background-color: #f5f8f6;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 35px 28px;
+    border-radius: 14px;
+    border: 1px solid #e4eee7;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #16834a;
+    box-shadow: 0 12px 28px rgba(22,131,74,0.12);
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #16834a;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+
+/* 7. WHY CHOOSE US */
+
+.why-us {
+    background-color: #252b28;
+    color: white;
+}
+
+.why-us .section-heading h2 {
+    color: white;
+}
+
+.why-us .section-heading p {
+    color: #8bd5a8;
+}
+
+.trust-list {
+    max-width: 950px;
+    margin: auto;
+}
+
+.trust-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 15px;
+    border-bottom: 1px solid #4b554f;
+}
+
+.trust-item:last-child {
+    border-bottom: none;
+}
+
+.trust-item span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #8bd5a8;
+}
+
+.trust-item h3 {
+    margin-bottom: 8px;
+    color: white;
+}
+
+.trust-item p {
+    color: #c5cec8;
+    line-height: 1.6;
+}
+
+
+/* 8. BOOKING FORM */
+
+#bookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 550px;
+    width: 100%;
+    margin: 25px auto;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    outline: none;
+}
+
+#bookingForm input:focus,
+#bookingForm select:focus,
+#bookingForm textarea:focus {
+    border-color: #16834a;
+}
+
+#bookingForm textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#bookingForm button {
+    width: 100%;
+    padding: 15px;
+    background-color: #16834a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* 9. CONTACT SECTION */
+
+.contact-content {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    line-height: 2.5;
+    overflow-wrap: anywhere;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #16834a;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+
+/* 10. LOCATION SECTION */
+
+.location {
+    background-color: #edf7f0;
+}
+
+.location-content {
+    text-align: center;
+    line-height: 2;
+}
+
+.location-content a {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #16834a;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+
+/* 11. FOOTER */
+
+footer {
+    background-color: #252b28;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+
+/* 12. BUTTON HOVER EFFECTS */
+
+.primary-btn,
+.secondary-btn,
+.nav-btn,
+.whatsapp-btn,
+.location-content a,
+#bookingForm button {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.primary-btn:hover,
+.nav-btn:hover,
+.location-content a:hover,
+#bookingForm button:hover {
+    background-color: #116b3b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(22,131,74,0.2);
+}
+
+.secondary-btn:hover {
+    background-color: #16834a;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.whatsapp-btn:hover {
+    background-color: #116b3b;
+    transform: translateY(-3px);
+}
+
+
+/* 13. ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #16834a;
+    outline-offset: 3px;
+}
+
+::selection {
+    background: #16834a;
+    color: white;
+}
+
+
+/* 14. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        min-height: auto;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+        flex: 1 1 100%;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 24px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        padding: 25px 18px;
+    }
+
+    .trust-item {
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .whatsapp-btn {
+        margin-left: 0;
+        margin-top: 12px;
+    }
+
+    #bookingForm {
+        width: 100%;
+    }
+
+    footer {
+        padding: 25px 12px;
+        font-size: 14px;
+    }
+}
+/* GOOGLE MAP */
+
+.map-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    min-height: 350px;
+}
+
+@media (max-width: 768px) {
+    .map-container iframe {
+        height: 300px;
+    }
+}
